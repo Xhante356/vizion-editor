@@ -12,7 +12,7 @@ Right-click any element. Edit anything. Save & publish. Done.
 
 ## Demo
 
-<video src="https://github.com/Xhante356/vizion-editor/raw/main/assets/demo.mp4" controls width="100%"></video>
+![Vizion Editor Demo](./assets/demo.gif)
 
 > Right-click any element → Edit text, colors, images → Save & publish. That's it.
 

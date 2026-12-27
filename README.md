@@ -10,9 +10,9 @@ Right-click any element. Edit anything. Save & publish. Done.
 
 ---
 
-## Demo
+## Preview
 
-![Vizion Editor Demo](./assets/demo.gif)
+![Vizion Editor Preview](./assets/demo.gif)
 
 > Right-click any element → Edit text, colors, images → Save & publish. That's it.
 

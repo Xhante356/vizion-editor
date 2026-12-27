@@ -12,9 +12,9 @@ Right-click any element. Edit anything. Save & publish. Done.
 
 ## Demo
 
-https://github.com/user-attachments/assets/demo-video
+[**Watch Demo Video**](https://github.com/Xhante356/vizion-editor/raw/main/assets/demo.mp4)
 
-> **Click the video above to watch Vizion Editor in action!**
+> Right-click any element → Edit text, colors, images → Save & publish. That's it.
 
 ---
 
